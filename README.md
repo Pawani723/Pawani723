@@ -75,13 +75,6 @@ I'm a **2nd-year Computer Science undergraduate at the University of Colombo Sch
 
 ---
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Pawani723&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
-</p>
-
----
 
 <p align="center">
   <i>✨ "Always curious. Always learning. Always building." ✨</i>
